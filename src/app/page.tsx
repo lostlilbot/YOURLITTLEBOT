@@ -438,7 +438,7 @@ function Pricing() {
               Pricing
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Simple, transparent pricing. All prices in USD. Payment via PayPal/Payoneer after booking.
+              Simple, transparent pricing. All prices in USD. Online payments accepted.
             </p>
           </div>
         </FadeIn>
