@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   description: "Your Reliable Remote Virtual Assistant from Honduras. Fast, reliable virtual assistance for busy entrepreneurs. Email, scheduling, research, and more — handled perfectly.",
   keywords: "virtual assistant, Honduras, VA, email management, calendar scheduling, data entry, lead generation, $15/hr",
   authors: [{ name: "Your Little Bot" }],
+  icons: {
+    icon: "/favicon.svg",
+  },
   openGraph: {
     title: "Your Little Bot — Professional Virtual Assistant Services | $15/hr",
     description: "Your Reliable Remote Virtual Assistant from Honduras. Fast, reliable virtual assistance for busy entrepreneurs.",

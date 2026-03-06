@@ -18,8 +18,7 @@ import {
   Star,
   ArrowRight,
   MapPin,
-  Clock,
-  Sparkles
+  Clock
 } from "lucide-react";
 
 // Animation component
@@ -72,9 +71,11 @@ function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <a href="#home" className="flex items-center gap-2">
-            <div className="w-10 h-10 bg-[#0A2540] rounded-lg flex items-center justify-center">
-              <Sparkles className="w-5 h-5 text-[#00BFA5]" />
-            </div>
+            <img 
+              src="/bot-logo.svg" 
+              alt="Your Little Bot Logo" 
+              className="w-10 h-10"
+            />
             <span className="font-display text-xl font-semibold text-[#0A2540]">
               Your Little Bot
             </span>
@@ -750,9 +751,11 @@ function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 bg-[#00BFA5] rounded-lg flex items-center justify-center">
-              <Sparkles className="w-4 h-4 text-white" />
-            </div>
+            <img 
+              src="/bot-logo.svg" 
+              alt="Your Little Bot Logo" 
+              className="w-8 h-8"
+            />
             <span className="text-white font-semibold">Your Little Bot</span>
           </div>
           
