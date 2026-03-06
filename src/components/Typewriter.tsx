@@ -35,7 +35,7 @@ export default function Typewriter({
 
   return (
     <span className={className}>
-      <span className="font-mono text-white">{displayedText}</span>
+      <span className="font-mono text-[#00BFA5]">{displayedText}</span>
       {isTyping && <span className={cursorClassName}></span>}
       {!isTyping && <span className={cursorClassName.replace("animate-pulse", "")}></span>}
     </span>
