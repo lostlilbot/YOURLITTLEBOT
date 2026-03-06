@@ -519,8 +519,8 @@ function About() {
             <div className="relative">
               <div className="w-full h-[400px] rounded-2xl overflow-hidden shadow-xl">
                 <img
-                  src="https://picsum.photos/id/433/800/600"
-                  alt="Honduras landscape"
+                  src="https://picsum.photos/id/180/800/600"
+                  alt="Professional workspace"
                   className="w-full h-full object-cover"
                 />
               </div>
