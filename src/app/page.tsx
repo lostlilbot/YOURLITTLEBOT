@@ -20,6 +20,7 @@ import {
   MapPin,
   Clock
 } from "lucide-react";
+import Typewriter from "@/components/Typewriter";
 
 // Animation component
 function FadeIn({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) {
@@ -177,7 +178,7 @@ function Hero() {
           transition={{ duration: 0.8 }}
         >
           <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-            Hi, I&apos;m Your Little Bot
+            <Typewriter text="Hi, I'm Your Little Bot" speed={100} className="inline" />
           </h1>
           <p className="text-xl sm:text-2xl text-gray-200 mb-8 max-w-3xl mx-auto leading-relaxed">
             Fast, reliable virtual assistance for busy entrepreneurs. Email, scheduling, research, and more — handled perfectly from Honduras.
