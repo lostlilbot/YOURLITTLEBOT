@@ -77,7 +77,7 @@ function Navbar() {
               alt="Your Little Bot Logo" 
               className="w-10 h-10"
             />
-            <span className="font-display text-xl font-semibold text-[#0A2540]">
+            <span className="font-display text-xl font-semibold text-[#00BFA5]">
               Your Little Bot
             </span>
           </a>
