@@ -177,8 +177,8 @@ function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-            <Typewriter text="Hi, I'm Your Little Bot" speed={100} className="inline" />
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6 drop-shadow-lg">
+            <Typewriter text="Hi, I'm Your Little Bot" speed={100} className="inline text-white" cursorClassName="inline-block w-[2px] h-[1em] bg-[#00BFA5] ml-1 animate-pulse" />
           </h1>
           <p className="text-xl sm:text-2xl text-gray-200 mb-8 max-w-3xl mx-auto leading-relaxed">
             Fast, reliable virtual assistance for busy entrepreneurs. Email, scheduling, research, and more — handled perfectly from Honduras.
